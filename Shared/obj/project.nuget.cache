@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "xMBpx/SSh02cuqS2JiqU96bnDxf5T7PeTg4moI0Tm2qqLjAkfT1kkN7BD4t+uZSYaiNqfcG6Tgv+/6y8eVCDFQ==",
+  "success": true,
+  "projectFilePath": "/Users/thoisecurity/coreASPNET/Shared/Shared.csproj",
+  "expectedPackageFiles": [
+    "/Users/thoisecurity/.nuget/packages/microsoft.bcl.asyncinterfaces/8.0.0/microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
+    "/Users/thoisecurity/.nuget/packages/microsoft.bcl.timeprovider/8.0.1/microsoft.bcl.timeprovider.8.0.1.nupkg.sha512",
+    "/Users/thoisecurity/.nuget/packages/microsoft.extensions.logging.abstractions/6.0.0/microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512",
+    "/Users/thoisecurity/.nuget/packages/microsoft.identitymodel.abstractions/8.15.0/microsoft.identitymodel.abstractions.8.15.0.nupkg.sha512",
+    "/Users/thoisecurity/.nuget/packages/microsoft.identitymodel.jsonwebtokens/7.0.3/microsoft.identitymodel.jsonwebtokens.7.0.3.nupkg.sha512",
+    "/Users/thoisecurity/.nuget/packages/microsoft.identitymodel.logging/8.15.0/microsoft.identitymodel.logging.8.15.0.nupkg.sha512",
+    "/Users/thoisecurity/.nuget/packages/microsoft.identitymodel.tokens/8.15.0/microsoft.identitymodel.tokens.8.15.0.nupkg.sha512",
+    "/Users/thoisecurity/.nuget/packages/system.identitymodel.tokens.jwt/7.0.3/system.identitymodel.tokens.jwt.7.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

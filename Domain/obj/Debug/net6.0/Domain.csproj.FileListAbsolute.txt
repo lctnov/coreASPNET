@@ -1,0 +1,12 @@
+/Users/thoisecurity/coreASPNET/Domain/bin/Debug/net6.0/Domain.deps.json
+/Users/thoisecurity/coreASPNET/Domain/bin/Debug/net6.0/Domain.dll
+/Users/thoisecurity/coreASPNET/Domain/bin/Debug/net6.0/Domain.pdb
+/Users/thoisecurity/coreASPNET/Domain/obj/Debug/net6.0/Domain.csproj.AssemblyReference.cache
+/Users/thoisecurity/coreASPNET/Domain/obj/Debug/net6.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thoisecurity/coreASPNET/Domain/obj/Debug/net6.0/Domain.AssemblyInfoInputs.cache
+/Users/thoisecurity/coreASPNET/Domain/obj/Debug/net6.0/Domain.AssemblyInfo.cs
+/Users/thoisecurity/coreASPNET/Domain/obj/Debug/net6.0/Domain.csproj.CoreCompileInputs.cache
+/Users/thoisecurity/coreASPNET/Domain/obj/Debug/net6.0/Domain.dll
+/Users/thoisecurity/coreASPNET/Domain/obj/Debug/net6.0/refint/Domain.dll
+/Users/thoisecurity/coreASPNET/Domain/obj/Debug/net6.0/Domain.pdb
+/Users/thoisecurity/coreASPNET/Domain/obj/Debug/net6.0/ref/Domain.dll

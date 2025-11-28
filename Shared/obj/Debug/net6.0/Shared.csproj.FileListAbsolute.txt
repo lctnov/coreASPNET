@@ -1,0 +1,15 @@
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/Shared.csproj.AssemblyReference.cache
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/Shared.AssemblyInfoInputs.cache
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/Shared.AssemblyInfo.cs
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/Shared.csproj.CoreCompileInputs.cache
+/Users/thoisecurity/coreASPNET/Shared/bin/Debug/net6.0/Shared.deps.json
+/Users/thoisecurity/coreASPNET/Shared/bin/Debug/net6.0/Shared.dll
+/Users/thoisecurity/coreASPNET/Shared/bin/Debug/net6.0/Shared.pdb
+/Users/thoisecurity/coreASPNET/Shared/bin/Debug/net6.0/Domain.dll
+/Users/thoisecurity/coreASPNET/Shared/bin/Debug/net6.0/Domain.pdb
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/Shared.csproj.CopyComplete
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/Shared.dll
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/refint/Shared.dll
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/Shared.pdb
+/Users/thoisecurity/coreASPNET/Shared/obj/Debug/net6.0/ref/Shared.dll
